@@ -1,0 +1,7 @@
+{
+  "name": "Thinkly Research",
+  "description": "Evidence-based academic and business research consultancy. Research • Evidence • Insight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
